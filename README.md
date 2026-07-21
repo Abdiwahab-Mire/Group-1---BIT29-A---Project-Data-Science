@@ -15,20 +15,6 @@ prediction.
 -   Train and compare four machine learning models
 -   Generate a professional report
 
-## Repository Structure
-
-``` text
-Data-Science-Final-Project/
-├── Stage1/
-├── Stage2/
-├── Stage3/
-├── Stage4/
-├── Machine_Learning/
-├── Models/
-├── Reports/
-├── Figures/
-├── README.md
-└── requirements.txt
 ```
 
 ## Pipeline
@@ -57,15 +43,10 @@ Data-Science-Final-Project/
 
 ## Machine Learning
 
-Models: 1. Logistic Regression 2. Random Forest 3. Support Vector
-Machine (SVM) 4. XGBoost
+Models: 1. Logistic Regression 2. Random Forest 3. Naive Bayes 4. XGBoost
 
 Evaluation: - Accuracy - Precision - Recall - F1-Score - ROC-AUC -
 Confusion Matrix
-
-## Author
-
-Abdiwahab Mire
 
 ## License
 
